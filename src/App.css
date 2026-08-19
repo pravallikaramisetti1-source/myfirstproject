@@ -1,0 +1,146 @@
+/* For the select dropdown */
+select#roomType {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: #fff;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+select#roomType:hover {
+  border-color: #666;
+}
+
+select#roomType:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 4px rgba(100, 108, 255, 0.25);
+}
+
+/* For the form control container */
+.form-control {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+/* For the input field */
+.form-control input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-control input:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 4px rgba(100, 108, 255, 0.25);
+}
+
+/* For the button */
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-hotel {
+  background-color: #646cff;
+  color: white;
+}
+
+.btn-hotel:hover {
+  background-color: #535bf2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-hotel:active {
+  transform: translateY(0);
+}
+button {
+    background-color: #f0f0f0;
+    color: #213547;
+}
+
+/* App root: center everything horizontally and vertically */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: #f8f9fa; /* subtle light background */
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 18px; /* base font size */
+  color: #212529;
+}
+
+/* Constrain the inner container so forms don't stretch too wide */
+.app-root .container {
+  max-width: 780px;
+  width: 100%;
+}
+
+/* Heading and form font sizes */
+.app-root h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.app-root label,
+.app-root input,
+.app-root select,
+.app-root button {
+  font-size: 1rem;
+}
+
+/* Remove Bootstrap top margin on the main section so centering is exact */
+.app-root section {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* centered card wrapper for main content */
+.center-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 30px rgba(18, 38, 63, 0.08);
+  text-align: center; /* center the header/text inside the card */
+}
+
+/* keep form controls left-aligned for readability */
+.center-box .form-label,
+.center-box .form-control,
+.center-box .form-select {
+  text-align: left;
+}
+
+/* slightly larger heading inside the card */
+.center-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+/* responsive adjustments */
+@media (max-width: 575px) {
+  .app-root {
+    padding: 1rem;
+    font-size: 16px;
+  }
+  .center-box {
+    padding: 1rem;
+  }
+}
